@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>轻取视频 · 链接提取工作台</title><link rel="stylesheet" href="./style.css"></head>
+<body>
+<header><a class="brand" href="/" aria-label="轻取视频首页"><span class="logo">↧</span>轻取视频</a><span class="version">本地预览版</span></header>
+<main>
+<section class="intro"><p class="eyebrow">你的素材，从一个链接开始</p><h1>复制链接。<br>把视频带走。</h1><p class="subtitle">粘贴分享内容，自动识别平台，提取原始视频播放源。</p><div class="platform" aria-label="支持的平台"><span class="platform-tag" data-platform="douyin">抖音</span><span class="platform-tag" data-platform="kuaishou">快手</span><span class="platform-tag" data-platform="bilibili">B站</span><span class="platform-tag" data-platform="xiaohongshu">小红书</span></div></section>
+<section class="workspace" aria-label="视频提取工作台">
+<div class="tabs"><button class="tab active" id="extract-tab" aria-pressed="true">链接提取</button><button class="tab" id="history-tab" aria-pressed="false">提取历史 <span id="count">0</span></button></div>
+<div id="extract-panel">
+<form id="parse-form"><label for="share">视频分享链接 <span id="detected-platform"></span></label><textarea id="share" maxlength="8000" placeholder="粘贴抖音、快手、B站或小红书链接，也支持整段分享文案…" required></textarea><div class="input-actions"><button type="button" id="paste" class="text-button">粘贴剪贴板</button><button type="button" id="clear" class="text-button muted">清空</button></div><button class="primary" id="submit" type="submit">提取视频 <span>↗</span></button></form>
+<p class="hint">优先获取原始播放源。原视频内嵌署名会保留。请使用你拥有或已获授权的作品。</p>
+<p id="status" role="status" aria-live="polite"></p>
+<section id="result" hidden><div class="result-heading"><h2 id="video-title"></h2><span>提取完成</span></div><p class="hint" id="result-meta"></p><video id="player" controls playsinline preload="metadata"></video><p id="playback-error" hidden>视频可能已过期或限制了外部播放，请重新提取，或打开原作品查看。</p><div class="result-actions"><a id="download" class="primary" download="video.mp4">下载视频 ↧</a><a id="source" target="_blank" rel="noopener noreferrer">查看原作品</a></div><p class="hint" id="result-hint"></p></section>
+<div class="local-tool"><div><strong>已有视频文件？</strong><p>从设备选择视频，直接预览。</p></div><label class="secondary" for="local-file">选择文件</label><input id="local-file" type="file" accept="video/*" hidden></div>
+</div>
+<div id="history-panel" hidden><div class="history-heading"><h2>最近提取</h2><button class="text-button" id="clear-history">清空记录</button></div><p class="hint">记录保存在当前浏览器，点击记录会重新获取有效播放地址。</p><div id="history-list"></div></div>
+</section>
+<aside class="guide"><h2>三步保存素材</h2><ol><li><span>1</span><div><strong>复制分享链接</strong><p>打开作品的分享菜单，点击复制链接。</p></div></li><li><span>2</span><div><strong>粘贴并提取</strong><p>自动识别平台，整段分享文案也可以直接粘贴。</p></div></li><li><span>3</span><div><strong>预览后保存</strong><p>确认视频内容和水印情况，点击下载保存。</p></div></li></ol></aside>
+</main><footer><span>轻取视频</span><span>让素材整理更轻一点。</span></footer><script src="./app.js" defer></script>
+</body></html>

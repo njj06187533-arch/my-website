@@ -1,0 +1,62 @@
+[
+  {
+    "platform": "douyin",
+    "mediaPath": "/c9dfdd2f07aaaa38cfdc951eb509f143/6b2baa2b/video/tos/cn/tos-cn-ve-15/osalPADX1IIywBQUllicYicQEPWVA9WwVE8xj/",
+    "status": "clear",
+    "reason": "已检查开头、中间和结尾，未见平台或作者水印。",
+    "checkedAt": "2026-12-23T10:01:47.462Z",
+    "checkedFrames": [
+      0.5,
+      8,
+      14
+    ]
+  },
+  {
+    "platform": "kuaishou",
+    "mediaPath": "/upic/2026/10/04/19/BMjAyNjEwMDQxOTI2MjlfMTIwMzU0NTA0Ml8yMTExMDk0Mzk5NDZfMV8z_b_Be0e262e9d7261ee6cc203b74c7e7c2d3.mp4",
+    "status": "clear",
+    "reason": "已检查开头、中间和结尾，未见平台或作者水印。",
+    "checkedAt": "2026-12-23T10:01:49.342Z",
+    "checkedFrames": [
+      1,
+      3.82,
+      5.64
+    ]
+  },
+  {
+    "platform": "xiaohongshu",
+    "mediaPath": "/pre_post/1040g2t0328lhnmugisig5ps6t8o23e05vjvacvo",
+    "status": "embedded",
+    "reason": "原片顶部仍有作者标记，无法提供完全无水印版本。",
+    "checkedAt": "2026-12-23T10:01:51.147Z",
+    "checkedFrames": [
+      1,
+      90,
+      197
+    ]
+  },
+  {
+    "platform": "bilibili",
+    "mediaPath": "/upgcxcode/36/94/43972759436/43972759436-1-192.mp4",
+    "status": "embedded",
+    "reason": "公开视频流右上角已含投稿标记，当前未获得无水印原片。",
+    "checkedAt": "2026-12-23T10:01:52.666Z",
+    "checkedFrames": [
+      1,
+      90,
+      1471.982
+    ]
+  },
+  {
+    "platform": "douyin",
+    "mediaPath": "/e2b74fb851cc111555f102d911bb2218/6b2bbc66/video/tos/cn/tos-cn-ve-15/oAB6ALpKnFgWfAiQIrED2mf0EW8Lg0zNACq2G9/",
+    "status": "embedded",
+    "reason": "当前原片画面顶部含原作者标记，未获得完全无水印原片。",
+    "checkedAt": "2026-12-23T11:16:51.585Z",
+    "checkedFrames": [
+      1,
+      89.71,
+      177.42
+    ]
+  }
+]
