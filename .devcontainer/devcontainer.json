@@ -1,0 +1,12 @@
+{
+  "name": "轻取视频",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "forwardPorts": [3081],
+  "portsAttributes": {
+    "3081": {
+      "label": "轻取视频",
+      "onAutoForward": "notify"
+    }
+  },
+  "postStartCommand": "bash .devcontainer/start.sh"
+}

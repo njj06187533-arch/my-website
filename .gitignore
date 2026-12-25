@@ -1,0 +1,14 @@
+node_modules/
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.mp4
+*.mov
+*.webm
+downloads/
+tmp/
+.DS_Store
+Thumbs.db
